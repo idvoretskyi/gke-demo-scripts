@@ -1,0 +1,24 @@
+# Repository settings — managed by https://github.com/apps/settings
+
+repository:
+  name: gke-demo-scripts
+  description: Shell scripts to quickly spin up and tear down a GKE cluster with preemptible nodes
+  homepage: https://github.com/idvoretskyi/gke-demo-scripts
+  topics:
+    - gke
+    - google-cloud
+    - kubernetes
+    - scripts
+    - demo
+  private: false
+  has_issues: true
+  has_projects: false
+  has_wiki: false
+  has_downloads: true
+  default_branch: main
+  allow_squash_merge: true
+  allow_merge_commit: false
+  allow_rebase_merge: false
+  delete_branch_on_merge: true
+  enable_automated_security_fixes: true
+  enable_vulnerability_alerts: true
